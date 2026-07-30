@@ -38,6 +38,7 @@ Download <a href="/assets/docs/CV_Mursalin.pdf" target="_blank" rel="noopener no
 - Literature
 - <a href="https://www.chess.com/member/mursachess" target="_blank" rel="noopener noreferrer">Chess</a>
 - <a href="https://www.instagram.com/mursalin_100" target="_blank" rel="noopener noreferrer">Photography</a>
+- <a href="https://www.geoguessr.com/user/60a3e87e7f92530001237468" target="_blank" rel="noopener noreferrer">Geoguessr</a>
 
 ---
 # Current and past affiliations
