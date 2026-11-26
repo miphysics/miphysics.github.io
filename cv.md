@@ -1,6 +1,6 @@
 # About me
 ---
-Download <a href="/assets/docs/CV_Mursalin.pdf" target="_blank" rel="noopener noreferrer">CV</a>.
+Download <a href="/assets/docs/CV_Mursalin.pdf" target="_blank" rel="noopener noreferrer">CV</a> _(last updated: Nov, 2026)_.
 
 ## Employment
 - April 2025 - present: **Postdoctoral researcher** at the _University of Augsburg_, Augsburg, Germany 
